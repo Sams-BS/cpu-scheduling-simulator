@@ -1,0 +1,6 @@
+cpu_scheduler
+cpu_scheduler.exe
+*.o
+bin/
+obj/
+HOW-TO-UPLOAD-TO-GITHUB.md
