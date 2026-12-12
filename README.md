@@ -73,5 +73,5 @@ Average Waiting Time = Total Waiting Time / Number of Processes
 - Using structs, vectors and queues in C++
 
 ## Made by
-Sams Bin Shahadat
+Sams Bin Shahadat,
 East West University
